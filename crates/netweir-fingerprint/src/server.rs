@@ -473,12 +473,16 @@ fn today() -> (i32, u8, u8) {
     (year as i32, month as u8, day as u8)
 }
 
+// rustls deprecates ring for lacking post-quantum key exchange; this server
+// picks its suites on purpose and never needs it.
+#[allow(deprecated)]
 fn tls_config(alpn: &[&[u8]], certificate: (Vec<u8>, Vec<u8>)) -> rustls::ServerConfig {
     let suites = rustls::crypto::ring::default_provider().cipher_suites;
     tls_config_with(alpn, certificate, suites)
 }
 
 /// `tls_config`, offering only `suites`.
+#[allow(deprecated)]
 fn tls_config_with(
     alpn: &[&[u8]],
     (cert_der, key_der): (Vec<u8>, Vec<u8>),

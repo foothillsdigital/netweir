@@ -41,6 +41,7 @@ impl ServerCertVerifier for AcceptAnything {
     ) -> Result<HandshakeSignatureValid, rustls::Error> {
         Ok(HandshakeSignatureValid::assertion())
     }
+    #[allow(deprecated)] // rustls deprecates ring for lacking post-quantum key exchange
     fn supported_verify_schemes(&self) -> Vec<SignatureScheme> {
         rustls::crypto::ring::default_provider()
             .signature_verification_algorithms
@@ -48,6 +49,7 @@ impl ServerCertVerifier for AcceptAnything {
     }
 }
 
+#[allow(deprecated)]
 fn client_config(alpn: &[u8]) -> rustls::ClientConfig {
     let mut config = rustls::ClientConfig::builder_with_provider(Arc::new(
         rustls::crypto::ring::default_provider(),

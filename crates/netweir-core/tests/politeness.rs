@@ -22,6 +22,7 @@ enum Later {
 /// a far-off or busy server's TLS handshake does, and which answers /a
 /// after `hold_a`. Records when the first byte of each request's head
 /// arrives, by path.
+#[allow(deprecated)] // rustls deprecates ring for lacking post-quantum key exchange
 async fn site(
     slow: Duration,
     later: Later,
