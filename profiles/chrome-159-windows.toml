@@ -1,0 +1,278 @@
+# Chrome 159 on Windows, as a top-level navigation.
+#
+# Written from profiles/chrome-159-windows.capture.json and
+# chrome-159-windows.http1.capture.json, which the capture tool recorded from
+# Chrome 159.0.8154.113 over HTTP/2 and HTTP/1.1: a page that sets a cookie,
+# a revisit, a cross-site redirect and a same-site redirect. netweir-core's
+# fingerprint test replays them and fails if any request differs.
+
+name = "chrome-159-windows"
+
+# Sent on every request, in this order and with this capitalisation, unless
+# the caller overrides one. HTTP/2 lowercases the names and drops Host and
+# Connection; this list is what Chrome sends over HTTP/1.1. An empty value
+# only holds a position: Cookie comes from the cookie jar, and over HTTP/2
+# each cookie goes out as its own field there. Authorization, from a login,
+# sits where chrome-159-windows.auth*.capture.json recorded Chrome putting it:
+# after Host, Connection, Content-Length and Cache-Control, before the rest,
+# in every kind of request below.
+headers = [
+    ["Host", ""],
+    ["Connection", "keep-alive"],
+    ["Authorization", ""],
+    ["sec-ch-ua", "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""],
+    ["sec-ch-ua-mobile", "?0"],
+    ["sec-ch-ua-platform", "\"Windows\""],
+    ["Upgrade-Insecure-Requests", "1"],
+    ["User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ["Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"],
+    ["Sec-Fetch-Site", "none"],
+    ["Sec-Fetch-Mode", "navigate"],
+    ["Sec-Fetch-User", "?1"],
+    ["Sec-Fetch-Dest", "document"],
+    ["Accept-Encoding", "gzip, deflate, br, zstd"],
+    ["Accept-Language", "en-US,en;q=0.9"],
+    ["Cookie", ""],
+]
+
+# After a redirect Chrome sends the same headers but moves the client hints
+# (sec-ch-ua*) to after Sec-Fetch-Dest.
+redirect_header_order = [
+    "Host",
+    "Connection",
+    "Authorization",
+    "Upgrade-Insecure-Requests",
+    "User-Agent",
+    "Accept",
+    "Sec-Fetch-Site",
+    "Sec-Fetch-Mode",
+    "Sec-Fetch-User",
+    "Sec-Fetch-Dest",
+    "sec-ch-ua",
+    "sec-ch-ua-mobile",
+    "sec-ch-ua-platform",
+    "Accept-Encoding",
+    "Accept-Language",
+    "Cookie",
+]
+
+# Chrome sends these only over HTTP/2, after the others.
+http2_headers = [
+    ["priority", "u=0, i"],
+]
+
+[tls]
+ciphers = [
+    "TLS_AES_128_GCM_SHA256",
+    "TLS_AES_256_GCM_SHA384",
+    "TLS_CHACHA20_POLY1305_SHA256",
+    "ECDHE-ECDSA-AES128-GCM-SHA256",
+    "ECDHE-RSA-AES128-GCM-SHA256",
+    "ECDHE-ECDSA-AES256-GCM-SHA384",
+    "ECDHE-RSA-AES256-GCM-SHA384",
+    "ECDHE-ECDSA-CHACHA20-POLY1305",
+    "ECDHE-RSA-CHACHA20-POLY1305",
+    "ECDHE-RSA-AES128-SHA",
+    "ECDHE-RSA-AES256-SHA",
+    "AES128-GCM-SHA256",
+    "AES256-GCM-SHA384",
+    "AES128-SHA",
+    "AES256-SHA",
+]
+groups = ["X25519MLKEM768", "X25519", "P-256", "P-384"]
+key_shares = ["X25519MLKEM768", "X25519"]
+signature_algorithms = [
+    "mldsa44",
+    "mldsa65",
+    "mldsa87",
+    "ecdsa_secp256r1_sha256",
+    "rsa_pss_rsae_sha256",
+    "rsa_pkcs1_sha256",
+    "ecdsa_secp384r1_sha384",
+    "rsa_pss_rsae_sha384",
+    "rsa_pkcs1_sha384",
+    "rsa_pss_rsae_sha512",
+    "rsa_pkcs1_sha512",
+]
+alpn = ["h2", "http/1.1"]
+alps = ["h2"]
+alps_new_codepoint = true
+certificate_compression = ["brotli"]
+grease = true
+grease_signature_algorithms = true
+permute_extensions = true
+ech_grease = true
+ocsp_stapling = true
+signed_certificate_timestamps = true
+session_ticket = true
+# The captures show it: Chrome's second connection to localhost resumed
+# the first one's session, sending pre_shared_key beside session_ticket.
+pre_shared_key = true
+# The trust_anchors extension body, without its length prefix: the IDs of
+# the roots in this Chrome's store.
+trust_anchors = "0582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f"
+
+[http2]
+# (setting id, value) in the order Chrome sends them.
+settings = [[1, 65536], [2, 0], [4, 6291456], [6, 262144]]
+window_update = 15663105
+pseudo_header_order = ["method", "authority", "scheme", "path"]
+headers_priority = { exclusive = true, depends_on = 0, weight = 255 }
+
+# A form submission: the navigation a person makes by pressing a form's
+# submit button, written from chrome-159-windows.post.capture.json and
+# .post.http1.capture.json. Empty values are filled per request: the body's
+# length and type, the Origin and Referer of the page the form is on, how
+# that page's site relates to the target's (Sec-Fetch-Site), and cookies.
+[form]
+headers = [
+    ["Host", ""],
+    ["Connection", "keep-alive"],
+    ["Content-Length", ""],
+    ["Cache-Control", "max-age=0"],
+    ["Authorization", ""],
+    ["sec-ch-ua", "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""],
+    ["sec-ch-ua-mobile", "?0"],
+    ["sec-ch-ua-platform", "\"Windows\""],
+    ["Upgrade-Insecure-Requests", "1"],
+    ["Content-Type", ""],
+    ["User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ["Origin", ""],
+    ["Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"],
+    ["Sec-Fetch-Site", ""],
+    ["Sec-Fetch-Mode", "navigate"],
+    ["Sec-Fetch-User", "?1"],
+    ["Sec-Fetch-Dest", "document"],
+    ["Referer", ""],
+    ["Accept-Encoding", "gzip, deflate, br, zstd"],
+    ["Accept-Language", "en-US,en;q=0.9"],
+    ["Cookie", ""],
+]
+http2_headers = [
+    ["priority", "u=0, i"],
+]
+
+# A page's own script sending a body with fetch(): not a navigation, so no
+# Upgrade-Insecure-Requests or Sec-Fetch-User, Accept */*, and the client
+# hints in an order of their own.
+[fetch]
+headers = [
+    ["Host", ""],
+    ["Connection", "keep-alive"],
+    ["Content-Length", ""],
+    ["Authorization", ""],
+    ["sec-ch-ua-platform", "\"Windows\""],
+    ["User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ["sec-ch-ua", "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""],
+    ["Content-Type", ""],
+    ["sec-ch-ua-mobile", "?0"],
+    ["Accept", "*/*"],
+    ["Origin", ""],
+    ["Sec-Fetch-Site", ""],
+    ["Sec-Fetch-Mode", "cors"],
+    ["Sec-Fetch-Dest", "empty"],
+    ["Referer", ""],
+    ["Accept-Encoding", "gzip, deflate, br, zstd"],
+    ["Accept-Language", "en-US,en;q=0.9"],
+    ["Cookie", ""],
+]
+http2_headers = [
+    ["priority", "u=1, i"],
+]
+# A lower weight than a navigation's 255, to match the priority header.
+headers_priority = { exclusive = true, depends_on = 0, weight = 219 }
+
+# An <img> on a page loading its picture: no-cors, Accept for images, and
+# an image's priority, below a script's. Written from
+# chrome-159-windows.image.capture.json and .image.http1.capture.json, which
+# recorded Chrome 159.0.8154.113 loading the capture tool's /image page.
+[image]
+headers = [
+    ["Host", ""],
+    ["Connection", "keep-alive"],
+    ["Authorization", ""],
+    ["sec-ch-ua-platform", "\"Windows\""],
+    ["User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ["sec-ch-ua", "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""],
+    ["sec-ch-ua-mobile", "?0"],
+    ["Accept", "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"],
+    ["Sec-Fetch-Site", ""],
+    ["Sec-Fetch-Mode", "no-cors"],
+    ["Sec-Fetch-Dest", "image"],
+    ["Referer", ""],
+    ["Accept-Encoding", "gzip, deflate, br, zstd"],
+    ["Accept-Language", "en-US,en;q=0.9"],
+    ["Cookie", ""],
+]
+http2_headers = [
+    ["priority", "u=2, i"],
+]
+# The HTTP/2 weight Chrome gives that priority.
+headers_priority = { exclusive = true, depends_on = 0, weight = 182 }
+
+# Following a link: a navigation from a page, as a person clicking it makes
+# one. The same headers as typing the address, except that Sec-Fetch-Site
+# says how the page's site relates to the link's, and Referer names the
+# page.
+[link]
+headers = [
+    ["Host", ""],
+    ["Connection", "keep-alive"],
+    ["Authorization", ""],
+    ["sec-ch-ua", "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""],
+    ["sec-ch-ua-mobile", "?0"],
+    ["sec-ch-ua-platform", "\"Windows\""],
+    ["Upgrade-Insecure-Requests", "1"],
+    ["User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ["Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"],
+    ["Sec-Fetch-Site", ""],
+    ["Sec-Fetch-Mode", "navigate"],
+    ["Sec-Fetch-User", "?1"],
+    ["Sec-Fetch-Dest", "document"],
+    ["Referer", ""],
+    ["Accept-Encoding", "gzip, deflate, br, zstd"],
+    ["Accept-Language", "en-US,en;q=0.9"],
+    ["Cookie", ""],
+]
+http2_headers = [
+    ["priority", "u=0, i"],
+]
+
+# The GET that follows a form submission answered with a redirect, as after
+# a login: the redirect order, the form's Cache-Control kept, and the form's
+# page as Referer.
+[after_form_redirect]
+headers = [
+    ["Host", ""],
+    ["Connection", "keep-alive"],
+    ["Cache-Control", "max-age=0"],
+    ["Authorization", ""],
+    ["Upgrade-Insecure-Requests", "1"],
+    ["User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"],
+    ["Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"],
+    ["Sec-Fetch-Site", ""],
+    ["Sec-Fetch-Mode", "navigate"],
+    ["Sec-Fetch-User", "?1"],
+    ["Sec-Fetch-Dest", "document"],
+    ["sec-ch-ua", "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""],
+    ["sec-ch-ua-mobile", "?0"],
+    ["sec-ch-ua-platform", "\"Windows\""],
+    ["Referer", ""],
+    ["Accept-Encoding", "gzip, deflate, br, zstd"],
+    ["Accept-Language", "en-US,en;q=0.9"],
+    ["Cookie", ""],
+]
+http2_headers = [
+    ["priority", "u=0, i"],
+]
+
+# Over HTTP/3 Chrome sends the headers above in the same order, lowercase,
+# without Host and Connection, after :method :authority :scheme :path,
+# and repeats each request's priority in a PRIORITY_UPDATE frame. The QUIC
+# and TLS side is netweir's quiche fork on btls, set up as Chrome 157's
+# QUIC sets itself up (crates/netweir-core/src/h3_chrome.rs), with the
+# groups, key shares, ALPS codepoint, certificate compression, ECH GREASE,
+# extension shuffling and trust anchors of [tls] above. Recorded in
+# chrome-159-windows.h3.capture.json.
+[http3]
+stack = "chrome-157"

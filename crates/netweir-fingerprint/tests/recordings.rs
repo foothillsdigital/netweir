@@ -38,8 +38,8 @@ fn resumed(c: &Capture) -> bool {
 }
 
 #[test]
-fn chrome_over_http3_on_macos_and_linux() {
-    for name in ["chrome-159-macos", "chrome-159-linux"] {
+fn chrome_over_http3_on_each_system() {
+    for name in ["chrome-159-macos", "chrome-159-linux", "chrome-159-windows"] {
         chrome_over_http3(name);
     }
 }
@@ -92,11 +92,12 @@ fn chrome_over_http3(name: &str) {
 }
 
 #[test]
-fn firefox_over_http3_on_macos_and_linux() {
+fn firefox_over_http3_on_each_system() {
     for name in [
         "firefox-161-macos",
         "firefox-162-macos",
         "firefox-162-linux",
+        "firefox-162-windows",
     ] {
         firefox_over_http3(name);
     }

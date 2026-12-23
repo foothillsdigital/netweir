@@ -24,6 +24,10 @@ const BUILT_IN: &[(&str, &str)] = &[
         include_str!("../../../profiles/chrome-159-linux.toml"),
     ),
     (
+        "chrome-159-windows",
+        include_str!("../../../profiles/chrome-159-windows.toml"),
+    ),
+    (
         "chrome-158-macos",
         include_str!("../../../profiles/chrome-158-macos.toml"),
     ),
@@ -50,6 +54,10 @@ const BUILT_IN: &[(&str, &str)] = &[
     (
         "firefox-162-linux",
         include_str!("../../../profiles/firefox-162-linux.toml"),
+    ),
+    (
+        "firefox-162-windows",
+        include_str!("../../../profiles/firefox-162-windows.toml"),
     ),
     (
         "firefox-161-macos",
@@ -79,10 +87,12 @@ const BUILT_IN: &[(&str, &str)] = &[
 
 /// The system `chrome` and `firefox` name a profile of: the one netweir
 /// runs on, so requests and a browser it starts name the same system.
-/// Chrome and Firefox were recorded on macOS and Linux; anywhere else
-/// (Windows) gets macOS's.
+/// Chrome and Firefox were recorded on macOS, Linux and Windows; anywhere
+/// else gets macOS's.
 const HOST: &str = if cfg!(target_os = "linux") {
     "linux"
+} else if cfg!(windows) {
+    "windows"
 } else {
     "macos"
 };
@@ -90,6 +100,8 @@ const HOST: &str = if cfg!(target_os = "linux") {
 /// What `profile="chrome"` means today.
 pub const DEFAULT: &str = if cfg!(target_os = "linux") {
     "chrome-159-linux"
+} else if cfg!(windows) {
+    "chrome-159-windows"
 } else {
     "chrome-159-macos"
 };
@@ -101,6 +113,8 @@ const LATEST: &[(&str, &str)] = &[
         "firefox",
         if cfg!(target_os = "linux") {
             "firefox-162-linux"
+        } else if cfg!(windows) {
+            "firefox-162-windows"
         } else {
             "firefox-162-macos"
         },
@@ -824,6 +838,8 @@ mod tests {
     fn chrome_and_firefox_name_this_systems_profile() {
         let os = if cfg!(target_os = "linux") {
             "linux"
+        } else if cfg!(windows) {
+            "windows"
         } else {
             "macos"
         };
@@ -839,28 +855,43 @@ mod tests {
             Profile::for_browser("chrome", "158").unwrap().name,
             "chrome-158-macos"
         );
-        // Each Linux profile is its macOS one with Linux's user agent and
-        // client hint: both were recorded sending nothing else different.
-        for (linux, macos) in [
-            ("chrome-159-linux", "chrome-159-macos"),
-            ("firefox-162-linux", "firefox-162-macos"),
+        // Each Linux and Windows profile is its macOS one with that system's
+        // user agent and client hint: each was recorded sending nothing else
+        // different.
+        for (other, macos, system) in [
+            ("chrome-159-linux", "chrome-159-macos", "(X11; Linux x86_64"),
+            (
+                "firefox-162-linux",
+                "firefox-162-macos",
+                "(X11; Linux x86_64",
+            ),
+            (
+                "chrome-159-windows",
+                "chrome-159-macos",
+                "(Windows NT 10.0; Win64; x64",
+            ),
+            (
+                "firefox-162-windows",
+                "firefox-162-macos",
+                "(Windows NT 10.0; Win64; x64",
+            ),
         ] {
-            let (l, m) = (
-                Profile::named(linux).unwrap(),
+            let (o, m) = (
+                Profile::named(other).unwrap(),
                 Profile::named(macos).unwrap(),
             );
             let names = |p: &Profile| p.headers.iter().map(|(k, _)| k.clone()).collect::<Vec<_>>();
-            assert_eq!(names(&l), names(&m), "{linux}");
-            for ((k, lv), (_, mv)) in l.headers.iter().zip(&m.headers) {
-                if lv != mv {
+            assert_eq!(names(&o), names(&m), "{other}");
+            for ((k, ov), (_, mv)) in o.headers.iter().zip(&m.headers) {
+                if ov != mv {
                     assert!(
                         k == "User-Agent" || k == "sec-ch-ua-platform",
-                        "{linux}: {k}"
+                        "{other}: {k}"
                     );
                 }
             }
-            let ua = &l.headers.iter().find(|(k, _)| k == "User-Agent").unwrap().1;
-            assert!(ua.contains("(X11; Linux x86_64"), "{linux}: {ua}");
+            let ua = &o.headers.iter().find(|(k, _)| k == "User-Agent").unwrap().1;
+            assert!(ua.contains(system), "{other}: {ua}");
         }
     }
 

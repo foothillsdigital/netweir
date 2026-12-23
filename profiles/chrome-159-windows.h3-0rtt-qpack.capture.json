@@ -1,0 +1,3579 @@
+[
+  {
+    "connection": 0,
+    "request": 0,
+    "ja4": "q13d0312h3_55b375c5d22e_178839b6cec1",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4866,
+        4867
+      ],
+      "extensions": [
+        65037,
+        57,
+        17613,
+        10,
+        13,
+        27,
+        0,
+        16,
+        43,
+        51,
+        51764,
+        45
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24
+      ],
+      "key_share_groups": [
+        4588,
+        29
+      ],
+      "signature_algorithms": [
+        1027,
+        2052,
+        1025,
+        1283,
+        2053,
+        1281,
+        2054,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        2
+      ],
+      "alps": [
+        "h3"
+      ],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": null,
+      "delegated_credentials": null,
+      "trust_anchors": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f",
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 0,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 1,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1115,
+                  "length": 113
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1228,
+                  "length": 144
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 12
+                },
+                {
+                  "type": "padding",
+                  "length": 20
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1020,
+                  "length": 95
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 159
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1639,
+                  "length": 274
+                },
+                {
+                  "type": "crypto",
+                  "offset": 56,
+                  "length": 2
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1372,
+                  "length": 16
+                },
+                {
+                  "type": "crypto",
+                  "offset": 58,
+                  "length": 3
+                },
+                {
+                  "type": "padding",
+                  "length": 12
+                },
+                {
+                  "type": "crypto",
+                  "offset": 12,
+                  "length": 19
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1388,
+                  "length": 251
+                },
+                {
+                  "type": "crypto",
+                  "offset": 31,
+                  "length": 25
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 2,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 680,
+                  "length": 210
+                },
+                {
+                  "type": "padding",
+                  "length": 13
+                },
+                {
+                  "type": "crypto",
+                  "offset": 907,
+                  "length": 33
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 77
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 5
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 468,
+                  "length": 212
+                },
+                {
+                  "type": "padding",
+                  "length": 105
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 940,
+                  "length": 80
+                },
+                {
+                  "type": "crypto",
+                  "offset": 61,
+                  "length": 407
+                },
+                {
+                  "type": "crypto",
+                  "offset": 890,
+                  "length": 17
+                },
+                {
+                  "type": "ping"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 3,
+          "value": "45c0",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 1904538678057294978,
+          "value": "628710dfdb74aec2731d",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "80010000",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "80f00000",
+          "grease": false
+        },
+        {
+          "id": 12584,
+          "value": "4f524947",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "0000000100000001ea9a6aea",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4067",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": 262144,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 100,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 9946378305,
+          "value": 2795440814,
+          "grease": true
+        }
+      ],
+      "control_frames": [
+        [
+          57343206507,
+          "c56b"
+        ],
+        [
+          984832,
+          "00753d302c2069"
+        ]
+      ],
+      "request_frames": [],
+      "encoder": [
+        {
+          "kind": "set_capacity",
+          "capacity": 65536
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 0,
+          "name": ":authority",
+          "value": "localhost:8453",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua",
+          "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-mobile",
+          "value": "?0",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 95,
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-site",
+          "value": "none",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-mode",
+          "value": "navigate",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-user",
+          "value": "?1",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-dest",
+          "value": "document",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 31,
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 72,
+          "name": "accept-language",
+          "value": "en-US,en;q=0.9",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "priority",
+          "value": "u=0, i",
+          "huffman_name": true,
+          "huffman_value": true
+        }
+      ],
+      "field_section": {
+        "required_insert_count": 14,
+        "base": 14,
+        "blocked": false,
+        "lines": [
+          {
+            "kind": "static",
+            "index": 17,
+            "name": ":method",
+            "value": "GET"
+          },
+          {
+            "kind": "dynamic",
+            "index": 13,
+            "name": ":authority",
+            "value": "localhost:8453"
+          },
+          {
+            "kind": "static",
+            "index": 23,
+            "name": ":scheme",
+            "value": "https"
+          },
+          {
+            "kind": "dynamic",
+            "index": 12,
+            "name": ":path",
+            "value": "/zero-rtt"
+          },
+          {
+            "kind": "dynamic",
+            "index": 11,
+            "name": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 10,
+            "name": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "kind": "dynamic",
+            "index": 9,
+            "name": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "kind": "static",
+            "index": 94,
+            "name": "upgrade-insecure-requests",
+            "value": "1"
+          },
+          {
+            "kind": "dynamic",
+            "index": 8,
+            "name": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          },
+          {
+            "kind": "dynamic",
+            "index": 7,
+            "name": "accept",
+            "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+          },
+          {
+            "kind": "dynamic",
+            "index": 6,
+            "name": "sec-fetch-site",
+            "value": "none"
+          },
+          {
+            "kind": "dynamic",
+            "index": 5,
+            "name": "sec-fetch-mode",
+            "value": "navigate"
+          },
+          {
+            "kind": "dynamic",
+            "index": 4,
+            "name": "sec-fetch-user",
+            "value": "?1"
+          },
+          {
+            "kind": "dynamic",
+            "index": 3,
+            "name": "sec-fetch-dest",
+            "value": "document"
+          },
+          {
+            "kind": "dynamic",
+            "index": 2,
+            "name": "accept-encoding",
+            "value": "gzip, deflate, br, zstd"
+          },
+          {
+            "kind": "dynamic",
+            "index": 1,
+            "name": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "kind": "dynamic",
+            "index": 0,
+            "name": "priority",
+            "value": "u=0, i"
+          }
+        ]
+      }
+    },
+    "path": "/zero-rtt",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":path",
+        "/zero-rtt"
+      ],
+      [
+        "sec-ch-ua",
+        "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+      ],
+      [
+        "sec-ch-ua-mobile",
+        "?0"
+      ],
+      [
+        "sec-ch-ua-platform",
+        "\"Windows\""
+      ],
+      [
+        "upgrade-insecure-requests",
+        "1"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      ],
+      [
+        "accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+      ],
+      [
+        "sec-fetch-site",
+        "none"
+      ],
+      [
+        "sec-fetch-mode",
+        "navigate"
+      ],
+      [
+        "sec-fetch-user",
+        "?1"
+      ],
+      [
+        "sec-fetch-dest",
+        "document"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 0,
+    "request": 1,
+    "ja4": "q13d0312h3_55b375c5d22e_178839b6cec1",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4866,
+        4867
+      ],
+      "extensions": [
+        65037,
+        57,
+        17613,
+        10,
+        13,
+        27,
+        0,
+        16,
+        43,
+        51,
+        51764,
+        45
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24
+      ],
+      "key_share_groups": [
+        4588,
+        29
+      ],
+      "signature_algorithms": [
+        1027,
+        2052,
+        1025,
+        1283,
+        2053,
+        1281,
+        2054,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        2
+      ],
+      "alps": [
+        "h3"
+      ],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": null,
+      "delegated_credentials": null,
+      "trust_anchors": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f",
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 0,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 1,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1115,
+                  "length": 113
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1228,
+                  "length": 144
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 12
+                },
+                {
+                  "type": "padding",
+                  "length": 20
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1020,
+                  "length": 95
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 159
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1639,
+                  "length": 274
+                },
+                {
+                  "type": "crypto",
+                  "offset": 56,
+                  "length": 2
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1372,
+                  "length": 16
+                },
+                {
+                  "type": "crypto",
+                  "offset": 58,
+                  "length": 3
+                },
+                {
+                  "type": "padding",
+                  "length": 12
+                },
+                {
+                  "type": "crypto",
+                  "offset": 12,
+                  "length": 19
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1388,
+                  "length": 251
+                },
+                {
+                  "type": "crypto",
+                  "offset": 31,
+                  "length": 25
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 2,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 680,
+                  "length": 210
+                },
+                {
+                  "type": "padding",
+                  "length": 13
+                },
+                {
+                  "type": "crypto",
+                  "offset": 907,
+                  "length": 33
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 77
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 5
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 468,
+                  "length": 212
+                },
+                {
+                  "type": "padding",
+                  "length": 105
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 940,
+                  "length": 80
+                },
+                {
+                  "type": "crypto",
+                  "offset": 61,
+                  "length": 407
+                },
+                {
+                  "type": "crypto",
+                  "offset": 890,
+                  "length": 17
+                },
+                {
+                  "type": "ping"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 3,
+          "value": "45c0",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 1904538678057294978,
+          "value": "628710dfdb74aec2731d",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "80010000",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "80f00000",
+          "grease": false
+        },
+        {
+          "id": 12584,
+          "value": "4f524947",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "0000000100000001ea9a6aea",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4067",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": 262144,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 100,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 9946378305,
+          "value": 2795440814,
+          "grease": true
+        }
+      ],
+      "control_frames": [
+        [
+          57343206507,
+          "c56b"
+        ],
+        [
+          984832,
+          "00753d302c2069"
+        ],
+        [
+          984832,
+          "04753d312c2069"
+        ]
+      ],
+      "request_frames": [],
+      "encoder": [
+        {
+          "kind": "set_capacity",
+          "capacity": 65536
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 0,
+          "name": ":authority",
+          "value": "localhost:8453",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua",
+          "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-mobile",
+          "value": "?0",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 95,
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-site",
+          "value": "none",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-mode",
+          "value": "navigate",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-user",
+          "value": "?1",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-dest",
+          "value": "document",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 31,
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 72,
+          "name": "accept-language",
+          "value": "en-US,en;q=0.9",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "priority",
+          "value": "u=0, i",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/probe?0",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 7,
+          "name": "sec-fetch-site",
+          "value": "same-origin",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 7,
+          "name": "sec-fetch-mode",
+          "value": "cors",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 6,
+          "name": "sec-fetch-dest",
+          "value": "empty",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 13,
+          "name": "referer",
+          "value": "https://localhost:8453/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 5,
+          "name": "priority",
+          "value": "u=1, i",
+          "huffman": true
+        }
+      ],
+      "field_section": {
+        "required_insert_count": 20,
+        "base": 20,
+        "blocked": false,
+        "lines": [
+          {
+            "kind": "static",
+            "index": 17,
+            "name": ":method",
+            "value": "GET"
+          },
+          {
+            "kind": "dynamic",
+            "index": 19,
+            "name": ":authority",
+            "value": "localhost:8453"
+          },
+          {
+            "kind": "static",
+            "index": 23,
+            "name": ":scheme",
+            "value": "https"
+          },
+          {
+            "kind": "dynamic",
+            "index": 5,
+            "name": ":path",
+            "value": "/probe?0"
+          },
+          {
+            "kind": "dynamic",
+            "index": 15,
+            "name": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 14,
+            "name": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          },
+          {
+            "kind": "dynamic",
+            "index": 17,
+            "name": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 16,
+            "name": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "kind": "static",
+            "index": 29,
+            "name": "accept",
+            "value": "*/*"
+          },
+          {
+            "kind": "dynamic",
+            "index": 4,
+            "name": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "kind": "dynamic",
+            "index": 3,
+            "name": "sec-fetch-mode",
+            "value": "cors"
+          },
+          {
+            "kind": "dynamic",
+            "index": 2,
+            "name": "sec-fetch-dest",
+            "value": "empty"
+          },
+          {
+            "kind": "dynamic",
+            "index": 1,
+            "name": "referer",
+            "value": "https://localhost:8453/zero-rtt"
+          },
+          {
+            "kind": "dynamic",
+            "index": 8,
+            "name": "accept-encoding",
+            "value": "gzip, deflate, br, zstd"
+          },
+          {
+            "kind": "dynamic",
+            "index": 7,
+            "name": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "kind": "dynamic",
+            "index": 0,
+            "name": "priority",
+            "value": "u=1, i"
+          }
+        ]
+      }
+    },
+    "path": "/probe?0",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":path",
+        "/probe?0"
+      ],
+      [
+        "sec-ch-ua-platform",
+        "\"Windows\""
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      ],
+      [
+        "sec-ch-ua",
+        "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+      ],
+      [
+        "sec-ch-ua-mobile",
+        "?0"
+      ],
+      [
+        "accept",
+        "*/*"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "sec-fetch-mode",
+        "cors"
+      ],
+      [
+        "sec-fetch-dest",
+        "empty"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "priority",
+        "u=1, i"
+      ]
+    ]
+  },
+  {
+    "connection": 0,
+    "request": 2,
+    "ja4": "q13d0312h3_55b375c5d22e_178839b6cec1",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4866,
+        4867
+      ],
+      "extensions": [
+        65037,
+        57,
+        17613,
+        10,
+        13,
+        27,
+        0,
+        16,
+        43,
+        51,
+        51764,
+        45
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24
+      ],
+      "key_share_groups": [
+        4588,
+        29
+      ],
+      "signature_algorithms": [
+        1027,
+        2052,
+        1025,
+        1283,
+        2053,
+        1281,
+        2054,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        2
+      ],
+      "alps": [
+        "h3"
+      ],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": null,
+      "delegated_credentials": null,
+      "trust_anchors": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f",
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 0,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 1,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1115,
+                  "length": 113
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1228,
+                  "length": 144
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 12
+                },
+                {
+                  "type": "padding",
+                  "length": 20
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1020,
+                  "length": 95
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 159
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1639,
+                  "length": 274
+                },
+                {
+                  "type": "crypto",
+                  "offset": 56,
+                  "length": 2
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1372,
+                  "length": 16
+                },
+                {
+                  "type": "crypto",
+                  "offset": 58,
+                  "length": 3
+                },
+                {
+                  "type": "padding",
+                  "length": 12
+                },
+                {
+                  "type": "crypto",
+                  "offset": 12,
+                  "length": 19
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1388,
+                  "length": 251
+                },
+                {
+                  "type": "crypto",
+                  "offset": 31,
+                  "length": 25
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 2,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 680,
+                  "length": 210
+                },
+                {
+                  "type": "padding",
+                  "length": 13
+                },
+                {
+                  "type": "crypto",
+                  "offset": 907,
+                  "length": 33
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 77
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 5
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 468,
+                  "length": 212
+                },
+                {
+                  "type": "padding",
+                  "length": 105
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 940,
+                  "length": 80
+                },
+                {
+                  "type": "crypto",
+                  "offset": 61,
+                  "length": 407
+                },
+                {
+                  "type": "crypto",
+                  "offset": 890,
+                  "length": 17
+                },
+                {
+                  "type": "ping"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 3,
+          "value": "45c0",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 1904538678057294978,
+          "value": "628710dfdb74aec2731d",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "80010000",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "80f00000",
+          "grease": false
+        },
+        {
+          "id": 12584,
+          "value": "4f524947",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "0000000100000001ea9a6aea",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4067",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": 262144,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 100,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 9946378305,
+          "value": 2795440814,
+          "grease": true
+        }
+      ],
+      "control_frames": [
+        [
+          57343206507,
+          "c56b"
+        ],
+        [
+          984832,
+          "00753d302c2069"
+        ],
+        [
+          984832,
+          "04753d312c2069"
+        ],
+        [
+          984832,
+          "08753d312c2069"
+        ]
+      ],
+      "request_frames": [],
+      "encoder": [
+        {
+          "kind": "set_capacity",
+          "capacity": 65536
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 0,
+          "name": ":authority",
+          "value": "localhost:8453",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua",
+          "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-mobile",
+          "value": "?0",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 95,
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-site",
+          "value": "none",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-mode",
+          "value": "navigate",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-user",
+          "value": "?1",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-dest",
+          "value": "document",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 31,
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 72,
+          "name": "accept-language",
+          "value": "en-US,en;q=0.9",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "priority",
+          "value": "u=0, i",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/probe?0",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 7,
+          "name": "sec-fetch-site",
+          "value": "same-origin",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 7,
+          "name": "sec-fetch-mode",
+          "value": "cors",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 6,
+          "name": "sec-fetch-dest",
+          "value": "empty",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 13,
+          "name": "referer",
+          "value": "https://localhost:8453/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 5,
+          "name": "priority",
+          "value": "u=1, i",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/favicon.ico",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 5,
+          "name": "sec-fetch-mode",
+          "value": "no-cors",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 5,
+          "name": "sec-fetch-dest",
+          "value": "image",
+          "huffman": true
+        }
+      ],
+      "field_section": {
+        "required_insert_count": 24,
+        "base": 24,
+        "blocked": false,
+        "lines": [
+          {
+            "kind": "static",
+            "index": 17,
+            "name": ":method",
+            "value": "GET"
+          },
+          {
+            "kind": "dynamic",
+            "index": 23,
+            "name": ":authority",
+            "value": "localhost:8453"
+          },
+          {
+            "kind": "static",
+            "index": 23,
+            "name": ":scheme",
+            "value": "https"
+          },
+          {
+            "kind": "dynamic",
+            "index": 3,
+            "name": ":path",
+            "value": "/favicon.ico"
+          },
+          {
+            "kind": "dynamic",
+            "index": 19,
+            "name": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 18,
+            "name": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          },
+          {
+            "kind": "dynamic",
+            "index": 21,
+            "name": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 20,
+            "name": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "kind": "dynamic",
+            "index": 2,
+            "name": "accept",
+            "value": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+          },
+          {
+            "kind": "dynamic",
+            "index": 8,
+            "name": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "kind": "dynamic",
+            "index": 1,
+            "name": "sec-fetch-mode",
+            "value": "no-cors"
+          },
+          {
+            "kind": "dynamic",
+            "index": 0,
+            "name": "sec-fetch-dest",
+            "value": "image"
+          },
+          {
+            "kind": "dynamic",
+            "index": 5,
+            "name": "referer",
+            "value": "https://localhost:8453/zero-rtt"
+          },
+          {
+            "kind": "dynamic",
+            "index": 12,
+            "name": "accept-encoding",
+            "value": "gzip, deflate, br, zstd"
+          },
+          {
+            "kind": "dynamic",
+            "index": 11,
+            "name": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "kind": "dynamic",
+            "index": 4,
+            "name": "priority",
+            "value": "u=1, i"
+          }
+        ]
+      }
+    },
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":path",
+        "/favicon.ico"
+      ],
+      [
+        "sec-ch-ua-platform",
+        "\"Windows\""
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      ],
+      [
+        "sec-ch-ua",
+        "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+      ],
+      [
+        "sec-ch-ua-mobile",
+        "?0"
+      ],
+      [
+        "accept",
+        "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "sec-fetch-mode",
+        "no-cors"
+      ],
+      [
+        "sec-fetch-dest",
+        "image"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "priority",
+        "u=1, i"
+      ]
+    ]
+  },
+  {
+    "connection": 1,
+    "request": 0,
+    "ja4": "q13d0314h3_55b375c5d22e_79cc91d6b50c",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4866,
+        4867
+      ],
+      "extensions": [
+        10,
+        57,
+        42,
+        13,
+        0,
+        16,
+        51,
+        17613,
+        65037,
+        27,
+        45,
+        43,
+        51764,
+        41
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24
+      ],
+      "key_share_groups": [
+        4588,
+        29
+      ],
+      "signature_algorithms": [
+        1027,
+        2052,
+        1025,
+        1283,
+        2053,
+        1281,
+        2054,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        2
+      ],
+      "alps": [
+        "h3"
+      ],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": null,
+      "delegated_credentials": null,
+      "trust_anchors": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f",
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 0,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 1,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1122,
+                  "length": 12
+                },
+                {
+                  "type": "padding",
+                  "length": 13
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 2
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 20,
+                  "length": 59
+                },
+                {
+                  "type": "padding",
+                  "length": 22
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1088,
+                  "length": 23
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1111,
+                  "length": 11
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1134,
+                  "length": 870
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 20
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1083,
+                  "length": 5
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 2,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1059,
+                  "length": 8
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1067,
+                  "length": 4
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 15
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 10
+                },
+                {
+                  "type": "crypto",
+                  "offset": 933,
+                  "length": 30
+                },
+                {
+                  "type": "crypto",
+                  "offset": 984,
+                  "length": 6
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1007,
+                  "length": 52
+                },
+                {
+                  "type": "crypto",
+                  "offset": 970,
+                  "length": 14
+                },
+                {
+                  "type": "padding",
+                  "length": 109
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 990,
+                  "length": 17
+                },
+                {
+                  "type": "crypto",
+                  "offset": 963,
+                  "length": 7
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1071,
+                  "length": 9
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1080,
+                  "length": 3
+                },
+                {
+                  "type": "crypto",
+                  "offset": 79,
+                  "length": 854
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 9,
+          "value": "4067",
+          "grease": false
+        },
+        {
+          "id": 1662344250569969002,
+          "value": "5b5ece3300eaf55c9cee0e",
+          "grease": true
+        },
+        {
+          "id": 5,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 32,
+          "value": "80010000",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 12583,
+          "value": "80010aa9",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "80f00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 3,
+          "value": "45c0",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "00000001000000015a8a2a0a",
+          "grease": false
+        },
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 12584,
+          "value": "4f524947",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": 262144,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 100,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 120469627126,
+          "value": 3223537986,
+          "grease": true
+        }
+      ],
+      "control_frames": [
+        [
+          52643340279,
+          "9628"
+        ],
+        [
+          984832,
+          "00753d302c2069"
+        ]
+      ],
+      "request_frames": [],
+      "early": true,
+      "encoder": [
+        {
+          "kind": "set_capacity",
+          "capacity": 65536
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 0,
+          "name": ":authority",
+          "value": "localhost:8453",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/again",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua",
+          "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-mobile",
+          "value": "?0",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 95,
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-site",
+          "value": "same-origin",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-mode",
+          "value": "navigate",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-dest",
+          "value": "document",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 13,
+          "name": "referer",
+          "value": "https://localhost:8453/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 31,
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 72,
+          "name": "accept-language",
+          "value": "en-US,en;q=0.9",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "priority",
+          "value": "u=0, i",
+          "huffman_name": true,
+          "huffman_value": true
+        }
+      ],
+      "field_section": {
+        "required_insert_count": 14,
+        "base": 14,
+        "blocked": false,
+        "lines": [
+          {
+            "kind": "static",
+            "index": 17,
+            "name": ":method",
+            "value": "GET"
+          },
+          {
+            "kind": "dynamic",
+            "index": 13,
+            "name": ":authority",
+            "value": "localhost:8453"
+          },
+          {
+            "kind": "static",
+            "index": 23,
+            "name": ":scheme",
+            "value": "https"
+          },
+          {
+            "kind": "dynamic",
+            "index": 12,
+            "name": ":path",
+            "value": "/again"
+          },
+          {
+            "kind": "dynamic",
+            "index": 11,
+            "name": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 10,
+            "name": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "kind": "dynamic",
+            "index": 9,
+            "name": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "kind": "static",
+            "index": 94,
+            "name": "upgrade-insecure-requests",
+            "value": "1"
+          },
+          {
+            "kind": "dynamic",
+            "index": 8,
+            "name": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          },
+          {
+            "kind": "dynamic",
+            "index": 7,
+            "name": "accept",
+            "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+          },
+          {
+            "kind": "dynamic",
+            "index": 6,
+            "name": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "kind": "dynamic",
+            "index": 5,
+            "name": "sec-fetch-mode",
+            "value": "navigate"
+          },
+          {
+            "kind": "dynamic",
+            "index": 4,
+            "name": "sec-fetch-dest",
+            "value": "document"
+          },
+          {
+            "kind": "dynamic",
+            "index": 3,
+            "name": "referer",
+            "value": "https://localhost:8453/zero-rtt"
+          },
+          {
+            "kind": "dynamic",
+            "index": 2,
+            "name": "accept-encoding",
+            "value": "gzip, deflate, br, zstd"
+          },
+          {
+            "kind": "dynamic",
+            "index": 1,
+            "name": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "kind": "dynamic",
+            "index": 0,
+            "name": "priority",
+            "value": "u=0, i"
+          }
+        ]
+      }
+    },
+    "path": "/again",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":path",
+        "/again"
+      ],
+      [
+        "sec-ch-ua",
+        "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+      ],
+      [
+        "sec-ch-ua-mobile",
+        "?0"
+      ],
+      [
+        "sec-ch-ua-platform",
+        "\"Windows\""
+      ],
+      [
+        "upgrade-insecure-requests",
+        "1"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      ],
+      [
+        "accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "sec-fetch-mode",
+        "navigate"
+      ],
+      [
+        "sec-fetch-dest",
+        "document"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 1,
+    "request": 1,
+    "ja4": "q13d0314h3_55b375c5d22e_79cc91d6b50c",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4866,
+        4867
+      ],
+      "extensions": [
+        10,
+        57,
+        42,
+        13,
+        0,
+        16,
+        51,
+        17613,
+        65037,
+        27,
+        45,
+        43,
+        51764,
+        41
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24
+      ],
+      "key_share_groups": [
+        4588,
+        29
+      ],
+      "signature_algorithms": [
+        1027,
+        2052,
+        1025,
+        1283,
+        2053,
+        1281,
+        2054,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        2
+      ],
+      "alps": [
+        "h3"
+      ],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": null,
+      "delegated_credentials": null,
+      "trust_anchors": "00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f",
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 0,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 1,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1122,
+                  "length": 12
+                },
+                {
+                  "type": "padding",
+                  "length": 13
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 2
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 20,
+                  "length": 59
+                },
+                {
+                  "type": "padding",
+                  "length": 22
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1088,
+                  "length": 23
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1111,
+                  "length": 11
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1134,
+                  "length": 870
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 20
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1083,
+                  "length": 5
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "size": 1230,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1230,
+              "packet_number": 2,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1059,
+                  "length": 8
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1067,
+                  "length": 4
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 15
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 10
+                },
+                {
+                  "type": "crypto",
+                  "offset": 933,
+                  "length": 30
+                },
+                {
+                  "type": "crypto",
+                  "offset": 984,
+                  "length": 6
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1007,
+                  "length": 52
+                },
+                {
+                  "type": "crypto",
+                  "offset": 970,
+                  "length": 14
+                },
+                {
+                  "type": "padding",
+                  "length": 109
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "crypto",
+                  "offset": 990,
+                  "length": 17
+                },
+                {
+                  "type": "crypto",
+                  "offset": 963,
+                  "length": 7
+                },
+                {
+                  "type": "padding",
+                  "length": 1
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1071,
+                  "length": 9
+                },
+                {
+                  "type": "crypto",
+                  "offset": 1080,
+                  "length": 3
+                },
+                {
+                  "type": "crypto",
+                  "offset": 79,
+                  "length": 854
+                },
+                {
+                  "type": "ping"
+                },
+                {
+                  "type": "ping"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 9,
+          "value": "4067",
+          "grease": false
+        },
+        {
+          "id": 1662344250569969002,
+          "value": "5b5ece3300eaf55c9cee0e",
+          "grease": true
+        },
+        {
+          "id": 5,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 32,
+          "value": "80010000",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 12583,
+          "value": "80010aa9",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "80f00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 3,
+          "value": "45c0",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "00000001000000015a8a2a0a",
+          "grease": false
+        },
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80600000",
+          "grease": false
+        },
+        {
+          "id": 12584,
+          "value": "4f524947",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": 262144,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 100,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 120469627126,
+          "value": 3223537986,
+          "grease": true
+        }
+      ],
+      "control_frames": [
+        [
+          52643340279,
+          "9628"
+        ],
+        [
+          984832,
+          "00753d302c2069"
+        ],
+        [
+          984832,
+          "04753d312c2069"
+        ]
+      ],
+      "request_frames": [],
+      "encoder": [
+        {
+          "kind": "set_capacity",
+          "capacity": 65536
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 0,
+          "name": ":authority",
+          "value": "localhost:8453",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/again",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua",
+          "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-mobile",
+          "value": "?0",
+          "huffman_name": true,
+          "huffman_value": false
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-ch-ua-platform",
+          "value": "\"Windows\"",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 95,
+          "name": "user-agent",
+          "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-site",
+          "value": "same-origin",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-mode",
+          "value": "navigate",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "sec-fetch-dest",
+          "value": "document",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 13,
+          "name": "referer",
+          "value": "https://localhost:8453/zero-rtt",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 31,
+          "name": "accept-encoding",
+          "value": "gzip, deflate, br, zstd",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 72,
+          "name": "accept-language",
+          "value": "en-US,en;q=0.9",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_literal_name",
+          "name": "priority",
+          "value": "u=0, i",
+          "huffman_name": true,
+          "huffman_value": true
+        },
+        {
+          "kind": "set_capacity",
+          "capacity": 65536
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 1,
+          "name": ":path",
+          "value": "/favicon.ico",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 29,
+          "name": "accept",
+          "value": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 7,
+          "name": "sec-fetch-mode",
+          "value": "no-cors",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 7,
+          "name": "sec-fetch-dest",
+          "value": "image",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": true,
+          "index": 13,
+          "name": "referer",
+          "value": "https://localhost:8453/again",
+          "huffman": true
+        },
+        {
+          "kind": "insert_with_name_reference",
+          "static_table": false,
+          "index": 5,
+          "name": "priority",
+          "value": "u=1, i",
+          "huffman": true
+        }
+      ],
+      "field_section": {
+        "required_insert_count": 20,
+        "base": 20,
+        "blocked": false,
+        "lines": [
+          {
+            "kind": "static",
+            "index": 17,
+            "name": ":method",
+            "value": "GET"
+          },
+          {
+            "kind": "dynamic",
+            "index": 19,
+            "name": ":authority",
+            "value": "localhost:8453"
+          },
+          {
+            "kind": "static",
+            "index": 23,
+            "name": ":scheme",
+            "value": "https"
+          },
+          {
+            "kind": "dynamic",
+            "index": 5,
+            "name": ":path",
+            "value": "/favicon.ico"
+          },
+          {
+            "kind": "dynamic",
+            "index": 15,
+            "name": "sec-ch-ua-platform",
+            "value": "\"Windows\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 14,
+            "name": "user-agent",
+            "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          },
+          {
+            "kind": "dynamic",
+            "index": 17,
+            "name": "sec-ch-ua",
+            "value": "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+          },
+          {
+            "kind": "dynamic",
+            "index": 16,
+            "name": "sec-ch-ua-mobile",
+            "value": "?0"
+          },
+          {
+            "kind": "dynamic",
+            "index": 4,
+            "name": "accept",
+            "value": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+          },
+          {
+            "kind": "dynamic",
+            "index": 12,
+            "name": "sec-fetch-site",
+            "value": "same-origin"
+          },
+          {
+            "kind": "dynamic",
+            "index": 3,
+            "name": "sec-fetch-mode",
+            "value": "no-cors"
+          },
+          {
+            "kind": "dynamic",
+            "index": 2,
+            "name": "sec-fetch-dest",
+            "value": "image"
+          },
+          {
+            "kind": "dynamic",
+            "index": 1,
+            "name": "referer",
+            "value": "https://localhost:8453/again"
+          },
+          {
+            "kind": "dynamic",
+            "index": 8,
+            "name": "accept-encoding",
+            "value": "gzip, deflate, br, zstd"
+          },
+          {
+            "kind": "dynamic",
+            "index": 7,
+            "name": "accept-language",
+            "value": "en-US,en;q=0.9"
+          },
+          {
+            "kind": "dynamic",
+            "index": 0,
+            "name": "priority",
+            "value": "u=1, i"
+          }
+        ]
+      }
+    },
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":path",
+        "/favicon.ico"
+      ],
+      [
+        "sec-ch-ua-platform",
+        "\"Windows\""
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+      ],
+      [
+        "sec-ch-ua",
+        "\"Google Chrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+      ],
+      [
+        "sec-ch-ua-mobile",
+        "?0"
+      ],
+      [
+        "accept",
+        "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "sec-fetch-mode",
+        "no-cors"
+      ],
+      [
+        "sec-fetch-dest",
+        "image"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/again"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "priority",
+        "u=1, i"
+      ]
+    ]
+  }
+]

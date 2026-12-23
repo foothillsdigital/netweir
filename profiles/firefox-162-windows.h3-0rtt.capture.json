@@ -1,0 +1,4580 @@
+[
+  {
+    "connection": 0,
+    "request": 0,
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866,
+        49195,
+        49199,
+        52393,
+        52392,
+        49196,
+        49200,
+        49171,
+        49172,
+        156,
+        157,
+        47,
+        53
+      ],
+      "extensions": [
+        0,
+        23,
+        65281,
+        10,
+        11,
+        35,
+        16,
+        5,
+        34,
+        18,
+        51,
+        43,
+        13,
+        45,
+        28,
+        27,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "supported_versions": [
+        772,
+        771
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        515,
+        513
+      ],
+      "cert_compression": [
+        1,
+        2,
+        3
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [
+        0
+      ],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "http/1.1",
+    "http2": null,
+    "path": "/zero-rtt",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        "Host",
+        "localhost:8453"
+      ],
+      [
+        "User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "Accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+      ],
+      [
+        "Accept-Language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "Accept-Encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "Connection",
+        "keep-alive"
+      ],
+      [
+        "Upgrade-Insecure-Requests",
+        "1"
+      ],
+      [
+        "Sec-Fetch-Dest",
+        "document"
+      ],
+      [
+        "Sec-Fetch-Mode",
+        "navigate"
+      ],
+      [
+        "Sec-Fetch-Site",
+        "none"
+      ],
+      [
+        "Sec-Fetch-User",
+        "?1"
+      ],
+      [
+        "Priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 1,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        51,
+        27,
+        45,
+        10,
+        23,
+        13,
+        16,
+        5,
+        0,
+        43,
+        34,
+        28,
+        65281,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 12,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1478,
+                  "length": 413
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 532
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 260
+            }
+          ]
+        },
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 13,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 532,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 263
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "164aec",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000010a3afa8a6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          3394837818016020192,
+          "855c9792"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/probe?0",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/probe?0"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "*/*"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "sec-fetch-dest",
+        "empty"
+      ],
+      [
+        "sec-fetch-mode",
+        "cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ]
+    ]
+  },
+  {
+    "connection": 1,
+    "request": 1,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        51,
+        27,
+        45,
+        10,
+        23,
+        13,
+        16,
+        5,
+        0,
+        43,
+        34,
+        28,
+        65281,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 12,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1478,
+                  "length": 413
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 532
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 260
+            }
+          ]
+        },
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 13,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 532,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 263
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "164aec",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000010a3afa8a6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          3394837818016020192,
+          "855c9792"
+        ],
+        [
+          984832,
+          "04753d36"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/favicon.ico"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "image/avif,image/jxl,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "sec-fetch-dest",
+        "image"
+      ],
+      [
+        "sec-fetch-mode",
+        "no-cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "priority",
+        "u=6"
+      ]
+    ]
+  },
+  {
+    "connection": 2,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        65281,
+        5,
+        34,
+        28,
+        27,
+        10,
+        43,
+        45,
+        23,
+        0,
+        16,
+        51,
+        13,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 18,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1088,
+                  "length": 803
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 142
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 240
+            }
+          ]
+        },
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 19,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 142,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 243
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "919342",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000018afa4ada6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          272014254458338763,
+          "ca53"
+        ],
+        [
+          984832,
+          "00753d302c69"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/again",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/again"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "upgrade-insecure-requests",
+        "1"
+      ],
+      [
+        "sec-fetch-dest",
+        "document"
+      ],
+      [
+        "sec-fetch-mode",
+        "navigate"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 3,
+    "request": 0,
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866,
+        49195,
+        49199,
+        52393,
+        52392,
+        49196,
+        49200,
+        49171,
+        49172,
+        156,
+        157,
+        47,
+        53
+      ],
+      "extensions": [
+        0,
+        23,
+        65281,
+        10,
+        11,
+        35,
+        16,
+        5,
+        34,
+        18,
+        51,
+        43,
+        13,
+        45,
+        28,
+        27,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "supported_versions": [
+        772,
+        771
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        515,
+        513
+      ],
+      "cert_compression": [
+        1,
+        2,
+        3
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [
+        0
+      ],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "http/1.1",
+    "http2": null,
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        "Host",
+        "localhost:8453"
+      ],
+      [
+        "User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "Accept",
+        "image/avif,image/jxl,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+      ],
+      [
+        "Accept-Language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "Accept-Encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "Sec-Fetch-Storage-Access",
+        "none"
+      ],
+      [
+        "Connection",
+        "keep-alive"
+      ],
+      [
+        "Referer",
+        "https://localhost:8453/again"
+      ],
+      [
+        "Sec-Fetch-Dest",
+        "image"
+      ],
+      [
+        "Sec-Fetch-Mode",
+        "no-cors"
+      ],
+      [
+        "Sec-Fetch-Site",
+        "cross-site"
+      ],
+      [
+        "Priority",
+        "u=6"
+      ]
+    ]
+  },
+  {
+    "connection": 4,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        16,
+        5,
+        13,
+        51,
+        43,
+        65281,
+        23,
+        28,
+        45,
+        34,
+        0,
+        10,
+        27,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 5,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1483,
+                  "length": 408
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 537
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 240
+            }
+          ]
+        },
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 6,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 537,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 243
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "a0549d",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000014a7abaaa6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "path": "",
+    "method": "",
+    "body": "",
+    "headers": []
+  },
+  {
+    "connection": 5,
+    "request": 0,
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866,
+        49195,
+        49199,
+        52393,
+        52392,
+        49196,
+        49200,
+        49171,
+        49172,
+        156,
+        157,
+        47,
+        53
+      ],
+      "extensions": [
+        0,
+        23,
+        65281,
+        10,
+        11,
+        35,
+        16,
+        5,
+        34,
+        18,
+        51,
+        43,
+        13,
+        45,
+        28,
+        27,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "supported_versions": [
+        772,
+        771
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        515,
+        513
+      ],
+      "cert_compression": [
+        1,
+        2,
+        3
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [
+        0
+      ],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "http/1.1",
+    "http2": null,
+    "path": "/zero-rtt",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        "Host",
+        "localhost:8453"
+      ],
+      [
+        "User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "Accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+      ],
+      [
+        "Accept-Language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "Accept-Encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "Connection",
+        "keep-alive"
+      ],
+      [
+        "Upgrade-Insecure-Requests",
+        "1"
+      ],
+      [
+        "Sec-Fetch-Dest",
+        "document"
+      ],
+      [
+        "Sec-Fetch-Mode",
+        "navigate"
+      ],
+      [
+        "Sec-Fetch-Site",
+        "none"
+      ],
+      [
+        "Sec-Fetch-User",
+        "?1"
+      ],
+      [
+        "Priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 6,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        65281,
+        0,
+        51,
+        28,
+        23,
+        45,
+        13,
+        10,
+        16,
+        34,
+        43,
+        5,
+        27,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 3,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1015,
+                  "length": 876
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 69
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 260
+            }
+          ]
+        },
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 4,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 69,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 263
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "e2f176",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000012aca6aaa6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          1790695299310932924,
+          "6a56d9c1"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/probe?0",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/probe?0"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "*/*"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "sec-fetch-dest",
+        "empty"
+      ],
+      [
+        "sec-fetch-mode",
+        "cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ]
+    ]
+  },
+  {
+    "connection": 6,
+    "request": 1,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        65281,
+        0,
+        51,
+        28,
+        23,
+        45,
+        13,
+        10,
+        16,
+        34,
+        43,
+        5,
+        27,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 3,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1015,
+                  "length": 876
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 69
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 260
+            }
+          ]
+        },
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 4,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 69,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 263
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "e2f176",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000012aca6aaa6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          1790695299310932924,
+          "6a56d9c1"
+        ],
+        [
+          984832,
+          "04753d36"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/favicon.ico"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "image/avif,image/jxl,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "sec-fetch-dest",
+        "image"
+      ],
+      [
+        "sec-fetch-mode",
+        "no-cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "priority",
+        "u=6"
+      ]
+    ]
+  },
+  {
+    "connection": 7,
+    "request": 0,
+    "ja4": "q13d0317h3_55b375c5d22e_eaaab5390495",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        28,
+        42,
+        23,
+        5,
+        65281,
+        13,
+        34,
+        10,
+        16,
+        0,
+        43,
+        27,
+        51,
+        45,
+        57,
+        65037,
+        41
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 13,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1071,
+              "packet_number": 6,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1178,
+                  "length": 860
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 159
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 161
+            }
+          ]
+        },
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1067,
+              "packet_number": 7,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 159,
+                  "length": 1019
+                }
+              ]
+            },
+            {
+              "kind": "0-rtt",
+              "size": 109
+            },
+            {
+              "kind": "zeros",
+              "size": 56
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "09eabf",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000015a9aba8a6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          813419517398605066,
+          ""
+        ],
+        [
+          984832,
+          "00753d302c69"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/again",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/again"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "upgrade-insecure-requests",
+        "1"
+      ],
+      [
+        "sec-fetch-dest",
+        "document"
+      ],
+      [
+        "sec-fetch-mode",
+        "navigate"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 8,
+    "request": 0,
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866,
+        49195,
+        49199,
+        52393,
+        52392,
+        49196,
+        49200,
+        49171,
+        49172,
+        156,
+        157,
+        47,
+        53
+      ],
+      "extensions": [
+        0,
+        23,
+        65281,
+        10,
+        11,
+        35,
+        16,
+        5,
+        34,
+        18,
+        51,
+        43,
+        13,
+        45,
+        28,
+        27,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "supported_versions": [
+        772,
+        771
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        515,
+        513
+      ],
+      "cert_compression": [
+        1,
+        2,
+        3
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [
+        0
+      ],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "http/1.1",
+    "http2": null,
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        "Host",
+        "localhost:8453"
+      ],
+      [
+        "User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "Accept",
+        "image/avif,image/jxl,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+      ],
+      [
+        "Accept-Language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "Accept-Encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "Sec-Fetch-Storage-Access",
+        "none"
+      ],
+      [
+        "Connection",
+        "keep-alive"
+      ],
+      [
+        "Referer",
+        "https://localhost:8453/again"
+      ],
+      [
+        "Sec-Fetch-Dest",
+        "image"
+      ],
+      [
+        "Sec-Fetch-Mode",
+        "no-cors"
+      ],
+      [
+        "Sec-Fetch-Site",
+        "cross-site"
+      ],
+      [
+        "Priority",
+        "u=6"
+      ]
+    ]
+  },
+  {
+    "connection": 9,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        23,
+        27,
+        43,
+        34,
+        5,
+        0,
+        65281,
+        10,
+        51,
+        45,
+        28,
+        16,
+        13,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 992,
+              "packet_number": 18,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1055,
+                  "length": 836
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 109
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 240
+            }
+          ]
+        },
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 989,
+              "packet_number": 19,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 109,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 243
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "728b5d",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "000000016aba2aaa6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "path": "",
+    "method": "",
+    "body": "",
+    "headers": []
+  },
+  {
+    "connection": 10,
+    "request": 0,
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866,
+        49195,
+        49199,
+        52393,
+        52392,
+        49196,
+        49200,
+        49171,
+        49172,
+        156,
+        157,
+        47,
+        53
+      ],
+      "extensions": [
+        0,
+        23,
+        65281,
+        10,
+        11,
+        35,
+        16,
+        5,
+        34,
+        18,
+        51,
+        43,
+        13,
+        45,
+        28,
+        27,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "supported_versions": [
+        772,
+        771
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        515,
+        513
+      ],
+      "cert_compression": [
+        1,
+        2,
+        3
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [
+        0
+      ],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "http/1.1",
+    "http2": null,
+    "path": "/zero-rtt",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        "Host",
+        "localhost:8453"
+      ],
+      [
+        "User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "Accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+      ],
+      [
+        "Accept-Language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "Accept-Encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "Connection",
+        "keep-alive"
+      ],
+      [
+        "Upgrade-Insecure-Requests",
+        "1"
+      ],
+      [
+        "Sec-Fetch-Dest",
+        "document"
+      ],
+      [
+        "Sec-Fetch-Mode",
+        "navigate"
+      ],
+      [
+        "Sec-Fetch-Site",
+        "none"
+      ],
+      [
+        "Sec-Fetch-User",
+        "?1"
+      ],
+      [
+        "Priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 11,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        16,
+        34,
+        0,
+        10,
+        13,
+        65281,
+        28,
+        43,
+        5,
+        51,
+        27,
+        45,
+        23,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 17,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1002,
+              "packet_number": 762,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1033,
+                  "length": 858
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 87
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 250
+            }
+          ]
+        },
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 999,
+              "packet_number": 763,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 87,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 253
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "909da7",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "00000001eafafa0a6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          2658224732855782020,
+          "22fe"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/probe?0",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/probe?0"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "*/*"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "sec-fetch-dest",
+        "empty"
+      ],
+      [
+        "sec-fetch-mode",
+        "cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ]
+    ]
+  },
+  {
+    "connection": 11,
+    "request": 1,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        16,
+        34,
+        0,
+        10,
+        13,
+        65281,
+        28,
+        43,
+        5,
+        51,
+        27,
+        45,
+        23,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 17,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1002,
+              "packet_number": 762,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1033,
+                  "length": 858
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 87
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 250
+            }
+          ]
+        },
+        {
+          "size": 1252,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 999,
+              "packet_number": 763,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 87,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 253
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "909da7",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "00000001eafafa0a6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          2658224732855782020,
+          "22fe"
+        ],
+        [
+          984832,
+          "04753d36"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/favicon.ico"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "image/avif,image/jxl,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "sec-fetch-dest",
+        "image"
+      ],
+      [
+        "sec-fetch-mode",
+        "no-cors"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "priority",
+        "u=6"
+      ]
+    ]
+  },
+  {
+    "connection": 12,
+    "request": 0,
+    "ja4": "q13d0317h3_55b375c5d22e_eaaab5390495",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        51,
+        34,
+        45,
+        5,
+        0,
+        65281,
+        42,
+        28,
+        16,
+        13,
+        23,
+        27,
+        43,
+        10,
+        57,
+        65037,
+        41
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 14,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1072,
+              "packet_number": 20,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1424,
+                  "length": 614
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 405
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 160
+            }
+          ]
+        },
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 1068,
+              "packet_number": 21,
+              "packet_number_len": 1,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 405,
+                  "length": 1019
+                }
+              ]
+            },
+            {
+              "kind": "0-rtt",
+              "size": 114
+            },
+            {
+              "kind": "zeros",
+              "size": 50
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "d54d96",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "00000001fa2acada6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "http3": {
+      "streams": [
+        [
+          2,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "settings": [
+        {
+          "id": 1,
+          "value": 65536,
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": 20,
+          "grease": false
+        },
+        {
+          "id": 727725890,
+          "value": 0,
+          "grease": false
+        },
+        {
+          "id": 16765559,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 51,
+          "value": 1,
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": 1,
+          "grease": false
+        }
+      ],
+      "control_frames": [
+        [
+          3070600251663109160,
+          "5972ce5c"
+        ],
+        [
+          984832,
+          "00753d302c69"
+        ]
+      ],
+      "request_frames": []
+    },
+    "path": "/again",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        ":method",
+        "GET"
+      ],
+      [
+        ":scheme",
+        "https"
+      ],
+      [
+        ":authority",
+        "localhost:8453"
+      ],
+      [
+        ":path",
+        "/again"
+      ],
+      [
+        "user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "accept",
+        "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+      ],
+      [
+        "accept-language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "accept-encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "alt-used",
+        "localhost:8453"
+      ],
+      [
+        "referer",
+        "https://localhost:8453/zero-rtt"
+      ],
+      [
+        "upgrade-insecure-requests",
+        "1"
+      ],
+      [
+        "sec-fetch-dest",
+        "document"
+      ],
+      [
+        "sec-fetch-mode",
+        "navigate"
+      ],
+      [
+        "sec-fetch-site",
+        "same-origin"
+      ],
+      [
+        "priority",
+        "u=0, i"
+      ]
+    ]
+  },
+  {
+    "connection": 13,
+    "request": 0,
+    "ja4": "t13d1517h2_8daaf6152771_3cbfd9057e0d",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866,
+        49195,
+        49199,
+        52393,
+        52392,
+        49196,
+        49200,
+        49171,
+        49172,
+        156,
+        157,
+        47,
+        53
+      ],
+      "extensions": [
+        0,
+        23,
+        65281,
+        10,
+        11,
+        35,
+        16,
+        5,
+        34,
+        18,
+        51,
+        43,
+        13,
+        45,
+        28,
+        27,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "supported_versions": [
+        772,
+        771
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        515,
+        513
+      ],
+      "cert_compression": [
+        1,
+        2,
+        3
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [
+        0
+      ],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "http/1.1",
+    "http2": null,
+    "path": "/favicon.ico",
+    "method": "GET",
+    "body": "",
+    "headers": [
+      [
+        "Host",
+        "localhost:8453"
+      ],
+      [
+        "User-Agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+      ],
+      [
+        "Accept",
+        "image/avif,image/jxl,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"
+      ],
+      [
+        "Accept-Language",
+        "en-US,en;q=0.9"
+      ],
+      [
+        "Accept-Encoding",
+        "gzip, deflate, br, zstd"
+      ],
+      [
+        "Sec-Fetch-Storage-Access",
+        "none"
+      ],
+      [
+        "Connection",
+        "keep-alive"
+      ],
+      [
+        "Referer",
+        "https://localhost:8453/again"
+      ],
+      [
+        "Sec-Fetch-Dest",
+        "image"
+      ],
+      [
+        "Sec-Fetch-Mode",
+        "no-cors"
+      ],
+      [
+        "Sec-Fetch-Site",
+        "cross-site"
+      ],
+      [
+        "Priority",
+        "u=6"
+      ]
+    ]
+  },
+  {
+    "connection": 14,
+    "request": 0,
+    "ja4": "q13d0315h3_55b375c5d22e_dc5437974b47",
+    "client_hello": {
+      "legacy_version": 771,
+      "ciphers": [
+        4865,
+        4867,
+        4866
+      ],
+      "extensions": [
+        23,
+        51,
+        5,
+        16,
+        27,
+        28,
+        45,
+        34,
+        13,
+        0,
+        10,
+        43,
+        65281,
+        57,
+        65037
+      ],
+      "server_name": "localhost",
+      "alpn": [
+        "h3"
+      ],
+      "supported_versions": [
+        772
+      ],
+      "supported_groups": [
+        4588,
+        29,
+        23,
+        24,
+        25
+      ],
+      "key_share_groups": [
+        4588,
+        29,
+        23
+      ],
+      "signature_algorithms": [
+        1027,
+        1283,
+        1539,
+        515,
+        2052,
+        2053,
+        2054,
+        1025,
+        1281,
+        1537,
+        513
+      ],
+      "cert_compression": [
+        1,
+        3,
+        2
+      ],
+      "alps": [],
+      "psk_modes": [
+        1
+      ],
+      "ec_point_formats": [],
+      "record_size_limit": 16385,
+      "delegated_credentials": [
+        1027,
+        1283,
+        1539,
+        515
+      ],
+      "trust_anchors": null,
+      "grease_extension_lengths": [],
+      "grease_key_share_lengths": []
+    },
+    "protocol": "h3",
+    "http2": null,
+    "quic": {
+      "version": 1,
+      "dcid_len": 8,
+      "scid_len": 3,
+      "token": "",
+      "datagrams": [
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 993,
+              "packet_number": 799,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 1482,
+                  "length": 409
+                },
+                {
+                  "type": "crypto",
+                  "offset": 0,
+                  "length": 536
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 239
+            }
+          ]
+        },
+        {
+          "size": 1232,
+          "packets": [
+            {
+              "kind": "initial",
+              "size": 990,
+              "packet_number": 800,
+              "packet_number_len": 2,
+              "frames": [
+                {
+                  "type": "crypto",
+                  "offset": 536,
+                  "length": 946
+                }
+              ]
+            },
+            {
+              "kind": "zeros",
+              "size": 242
+            }
+          ]
+        }
+      ],
+      "transport_parameters": [
+        {
+          "id": 1,
+          "value": "80007530",
+          "grease": false
+        },
+        {
+          "id": 4,
+          "value": "81800000",
+          "grease": false
+        },
+        {
+          "id": 5,
+          "value": "80c00000",
+          "grease": false
+        },
+        {
+          "id": 6,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 7,
+          "value": "80100000",
+          "grease": false
+        },
+        {
+          "id": 8,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 9,
+          "value": "4064",
+          "grease": false
+        },
+        {
+          "id": 11,
+          "value": "14",
+          "grease": false
+        },
+        {
+          "id": 14,
+          "value": "08",
+          "grease": false
+        },
+        {
+          "id": 15,
+          "value": "0f510d",
+          "grease": false
+        },
+        {
+          "id": 17,
+          "value": "00000001da2ada9a6b3343cf00000001",
+          "grease": false
+        },
+        {
+          "id": 29,
+          "value": "",
+          "grease": false
+        },
+        {
+          "id": 4278378010,
+          "value": "43e8",
+          "grease": true
+        },
+        {
+          "id": 32,
+          "value": "8000ffff",
+          "grease": false
+        }
+      ]
+    },
+    "path": "",
+    "method": "",
+    "body": "",
+    "headers": []
+  }
+]

@@ -479,18 +479,17 @@ Netweir copies both. Two cookies with the same path go out newest first.
 And once a site has answered over HTTP/1.1, Safari stops offering it
 HTTP/2 on new connections, so Netweir does the same.
 
-Chrome and Firefox were recorded on Linux as well, and `chrome` and
-`firefox` take the recording from the system Netweir runs on. On Linux
-that's `chrome-159-linux` and `firefox-162-linux`, whose user agent and
-client hints say Linux, as a browser Netweir drives there does, so a
+Chrome and Firefox were recorded on Linux and Windows as well, and
+`chrome` and `firefox` take the recording from the system Netweir runs on.
+On Linux that's `chrome-159-linux` and `firefox-162-linux`, and on Windows
+`chrome-159-windows` and `firefox-162-windows`, whose user agent and
+client hints say that system, as a browser Netweir drives there does, so a
 cookie carried from `netweir.browser()` to `netweir.get()` comes from one
-operating system. On Linux the two browsers sent nothing else that
-differs from macOS: the TLS handshake, HTTP/2, HTTP/3 and header order
-are the same, and the same tests hold Netweir to both recordings. A
+operating system. On Linux and Windows the two browsers sent nothing else
+that differs from macOS: the TLS handshake, HTTP/2, HTTP/3 and header
+order are the same, and the same tests hold Netweir to every recording. A
 profile named in full, such as `chrome-159-macos`, is that one anywhere.
-Windows hasn't been recorded yet, so there `chrome` and `firefox` still
-say macOS, and Safari says macOS everywhere; Windows is tracked in
-[#509](https://github.com/netweir/netweir/issues/509).
+Safari says macOS everywhere.
 
 Firefox goes over HTTP/3 too. When a site offers it in `Alt-Svc` or its
 HTTPS DNS record, which Netweir asks the system for as Firefox does, the

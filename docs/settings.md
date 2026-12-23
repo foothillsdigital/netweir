@@ -25,7 +25,7 @@ a spider's own `http_auth` always wins.
 
 | Setting | Default | Does |
 |---|---|---|
-| `profile` | `"chrome"` | the browser every request looks like: `"chrome"`, `"firefox"` or `"safari"` (the newest of each; Chrome and Firefox as recorded on Linux when Netweir runs there, on macOS elsewhere), or a version such as `"chrome-159-linux"` or `"safari-27-macos"` |
+| `profile` | `"chrome"` | the browser every request looks like: `"chrome"`, `"firefox"` or `"safari"` (the newest of each; Chrome and Firefox as recorded on the system Netweir runs on: Linux, Windows, or macOS elsewhere), or a version such as `"chrome-159-linux"`, `"firefox-162-windows"` or `"safari-27-macos"` |
 | `proxy` | `None` | an `http://`, `https://` or `socks5://` proxy for every request (`socks5h://` to have the proxy look names up); any other scheme is an error |
 | `proxies` | `()` | proxies to send requests through, as `proxy_rotation` says |
 | `proxy_rotation` | `"on_block"` | how `proxies` are used: `"on_block"` (a site takes the next proxy each time it blocks a session), `"per_request"` (every request takes the next) or `"per_host"` (each site keeps one until a block moves it on); the last two need `proxies` and refuse `proxy`. See [Proxies](self-healing.md#proxies) |
